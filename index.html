@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="The Pixel Vault is a small online video game museum with exhibits on my three favorite games: Grand Theft Auto V, Minecraft and Valorant.">
+  <title>The Pixel Vault | A Video Game Museum</title>
+  <link rel="icon" href="logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <nav class="nav wrap" aria-label="Main">
+      <a class="brand" href="index.html"><img src="logo.svg" alt="" width="40" height="40"><span>The Pixel <b>Vault</b></span></a>
+      <ul>
+        <li><a class="nav-link" href="index.html" aria-current="page">Lobby</a></li>
+        <li><a class="nav-link" href="game1.html">GTA V</a></li>
+        <li><a class="nav-link" href="game2.html">Minecraft</a></li>
+        <li><a class="nav-link" href="game3.html">Valorant</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main" class="wrap">
+    <section class="hero">
+      <div>
+        <span class="eyebrow">Now open &middot; Admission free</span>
+        <h1>Welcome to <span class="glow">The Pixel Vault</span></h1>
+        <p class="lead">A tiny museum dedicated to my three favorite video games. Each hall tells the story of one game: where it came from, how it plays, and why it earned a permanent spot in my collection.</p>
+        <div class="btn-row">
+          <a class="btn btn-main" href="game1.html">Start the tour &rarr;</a>
+          <a class="btn btn-ghost" href="#halls">See all exhibits</a>
+        </div>
+      </div>
+      <figure class="frame">
+        <img src="hero.svg" alt="A neon-lit museum gallery with three framed video game exhibits on the wall" width="600" height="420">
+        <figcaption>THE MAIN GALLERY</figcaption>
+      </figure>
+    </section>
+
+    <ul class="stats" aria-label="The collection by the numbers">
+      <li><strong>3</strong><span>Exhibit halls</span></li>
+      <li><strong>2009&ndash;2020</strong><span>Years they first launched</span></li>
+      <li><strong>500M+</strong><span>Copies of GTA V and Minecraft sold</span></li>
+      <li><strong>24/7</strong><span>Opening hours</span></li>
+    </ul>
+
+    <section class="section" id="halls" aria-labelledby="halls-title">
+      <h2 class="section-title" id="halls-title">The exhibit halls</h2>
+      <p class="section-sub">Three very different games: an open-world crime epic, a sandbox of endless blocks, and a razor-sharp tactical shooter. Pick a hall to enter.</p>
+      <div class="exhibits">
+        <a class="exhibit ex-gta" href="game1.html">
+          <img class="thumb" src="gta-city.svg" alt="A sunset over a palm-lined coastal city" width="600" height="400">
+          <div class="body">
+            <span class="hall">Hall 01 &middot; 2013</span>
+            <h3>Grand Theft Auto V</h3>
+            <p>Three criminals, one sun-soaked city, and the most successful entertainment launch in history.</p>
+            <span class="more">Enter Hall 01 &rarr;</span>
+          </div>
+        </a>
+        <a class="exhibit ex-mc" href="game2.html">
+          <img class="thumb" src="mc-world.svg" alt="A blocky voxel landscape with a cube tree and water" width="600" height="400">
+          <div class="body">
+            <span class="hall">Hall 02 &middot; 2011</span>
+            <h3>Minecraft</h3>
+            <p>Punch a tree, build a house, survive the night. The best-selling video game of all time.</p>
+            <span class="more">Enter Hall 02 &rarr;</span>
+          </div>
+        </a>
+        <a class="exhibit ex-val" href="game3.html">
+          <img class="thumb" src="val-arena.svg" alt="A top-down tactical map with bomb sites A and B" width="600" height="400">
+          <div class="body">
+            <span class="hall">Hall 03 &middot; 2020</span>
+            <h3>Valorant</h3>
+            <p>Five against five, one Spike, and a single round that can swing on one perfect shot.</p>
+            <span class="more">Enter Hall 03 &rarr;</span>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="visit-title">
+      <h2 class="section-title" id="visit-title">Plan your visit</h2>
+      <p class="section-sub">Everything you need to know before you walk the halls.</p>
+      <div class="info-grid">
+        <div class="panel">
+          <h3>Hours &amp; tickets</h3>
+          <p>Open every day, all day. Admission is always free and no controller is required.</p>
+        </div>
+        <div class="panel">
+          <h3>Suggested route</h3>
+          <ul>
+            <li><a href="game1.html">Hall 01: Grand Theft Auto V</a></li>
+            <li><a href="game2.html">Hall 02: Minecraft</a></li>
+            <li><a href="game3.html">Hall 03: Valorant</a></li>
+          </ul>
+        </div>
+        <div class="panel">
+          <h3>Museum rules</h3>
+          <ul>
+            <li>No spoilers in the gift shop.</li>
+            <li>Creepers must wait outside.</li>
+            <li>Please do not plant the Spike near the exhibits.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="note">
+        <p><strong>From the curator:</strong> I have spent more hours in these three games than I would like to admit. This museum is my way of saying thanks to the worlds that kept me up way past bedtime. Enjoy the tour!</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>&copy; 2026 The Pixel Vault &middot; Curated by Odin Pickles &middot; <a href="index.html">Return to the lobby</a></p>
+      <p>A fan-made museum. Not affiliated with Rockstar Games, Mojang Studios or Riot Games. Game names belong to their owners.</p>
+    </div>
+  </footer>
+</body>
+</html>
